@@ -1,0 +1,12 @@
+### Reflexion Aufgabe 01
+
+-Das Navigieren im Terminal über absolute und relative Pfade kannte ich schon.
+
+### Reflexion Aufgabe 02
+
+-Das kopieren mit 'mv' und das löschen mit 'rm' habe ich schnell im Kopf gehabt.
+-Das erstellen musste ich mir noch mal genauer anschauen.
+
+### Reflexion Aufgabe 04
+
+-Der Kommandozeilen-Texteditor ist ansich gut aber leider gibt es keine Rechtschreib-Überprüfung.
